@@ -1,90 +1,607 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Delaney & Tessa Forever</title> <style> * { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: Georgia, "Times New Roman", serif; background: #f8f6f2; color: #292724; line-height: 1.7; } .container { width: min(900px, 90%); margin: 0 auto; } header { min-height: 75vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 80px 20px; } .hero { max-width: 750px; } .eyebrow { font-family: Arial, sans-serif; font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; color: #77716a; margin-bottom: 25px; } h1 { font-size: clamp(3rem, 8vw, 6.5rem); font-weight: normal; letter-spacing: -0.04em; line-height: 1; margin-bottom: 30px; } .intro { font-size: 1.3rem; color: #55504a; margin-bottom: 25px; } .date { font-family: Arial, sans-serif; font-size: 0.85rem; letter-spacing: 0.2em; text-transform: uppercase; color: #77716a; } .divider { width: 60px; height: 1px; background: #aaa39a; margin: 30px auto; } section { padding: 90px 0; border-top: 1px solid #ddd8d0; } .section-title { text-align: center; font-size: 2rem; font-weight: normal; margin-bottom: 60px; } .event { text-align: center; max-width: 600px; margin: 0 auto 60px; } .event:last-child { margin-bottom: 0; } .event-date { font-family: Arial, sans-serif; font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: #77716a; margin-bottom: 12px; } .event h3 { font-size: 1.7rem; font-weight: normal; margin-bottom: 8px; } .location { font-style: italic; color: #655f58; margin-bottom: 15px; } .event p { color: #5b5650; } .info { max-width: 650px; margin: 0 auto; text-align: center; } .info p { color: #5b5650; margin-bottom: 20px; } .highlight { color: #292724; font-weight: bold; } footer { padding: 70px 20px; text-align: center; border-top: 1px solid #ddd8d0; } footer h2 { font-size: 2rem; font-weight: normal; margin-bottom: 20px; } footer p { color: #77716a; } @media (max-width: 600px) { header { min-height: 65vh; padding: 60px 20px; } section { padding: 65px 0; } .section-title { margin-bottom: 45px; } h1 { font-size: 3.5rem; } .intro { font-size: 1.1rem; } } </style> </head> <body> <header> <div class="hero"> <div class="eyebrow">We're getting married</div>
-  <h1>Delaney &amp;<br>Tessa Forever</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tessa &amp; Delaney · 02.27.27</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+</head>
+<body>
 
-  <div class="divider"></div>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..600;1,300..500&amp;display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'WCRC';src:url('fonts/wcrc.otf') format('opentype');font-display:swap}
+body{margin:0;background:#F3D5D6}
+a{color:inherit;text-decoration:none}
+*{box-sizing:border-box}
+.wrap{max-width:1320px;margin:0 auto;padding-left:clamp(20px,4vw,56px);padding-right:clamp(20px,4vw,56px)}
+.sec{padding-top:clamp(80px,10vw,144px);padding-bottom:clamp(80px,10vw,144px)}
+.wcrc{font-family:'WCRC',Georgia,serif;font-weight:400}
+.h2{font-family:'WCRC',Georgia,serif;font-weight:400;font-size:clamp(56px,10vw,152px);line-height:.88;margin:0}
+.num{font-family:'WCRC',Georgia,serif;font-weight:400;font-size:clamp(20px,1.8vw,26px);line-height:1}
+.lead{font-size:clamp(24px,2.3vw,34px);line-height:1.22;letter-spacing:-.02em;font-weight:400;margin:0}
+.body{font-size:17px;line-height:1.65;margin:0}
+.meta{font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase}
+.photo{display:block;width:100%;height:100%;object-fit:cover}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;border-bottom:1px solid currentColor;padding-bottom:clamp(20px,2.4vw,32px)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(32px,5vw,72px);align-items:center}
+.facts{margin:0;display:grid;grid-template-columns:112px 1fr;font-size:17px;line-height:1.55}
+.facts dt{padding:20px 0 16px;border-top:1px solid var(--rule)}
+.facts dd{margin:0;padding:16px 0;border-top:1px solid var(--rule)}
+.facts dt:last-of-type,.facts dd:last-of-type{border-bottom:1px solid var(--rule)}
+.nav a{font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:16px 0;display:inline-block}
+.nav a:hover{color:#FF8A80}
+.ul{border-bottom:1px solid currentColor;padding-bottom:3px;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;display:inline-block}
+.ul:hover{opacity:.7}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 32px;border:1px solid currentColor;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;transition:background .25s,color .25s;font-family:inherit;cursor:pointer;background:transparent;color:inherit}
+.btn:hover{background:#FFF1EC;color:#B01E5E;border-color:#FFF1EC}
+.ticker{display:flex;width:max-content;animation:tick 48s linear infinite}
+.ticker span{white-space:nowrap}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker{animation:none}}
+.card{display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:clamp(28px,3vw,40px);min-height:240px;transition:transform .25s;border:0;text-align:left;font-family:inherit;cursor:pointer}
+a.card,button.card{text-decoration:none}
+a.card:hover,button.card:hover{transform:translateY(-4px)}
+.hero{height:clamp(600px,58vw,840px)}
+.lace-band{height:clamp(56px,6vw,84px);background-image:url('img/lace-trim.png');background-size:auto 100%;background-repeat:repeat-x;background-position:center top}
+.lace-card{border-style:solid;border-width:clamp(40px,5vw,62px) clamp(44px,5.4vw,68px) clamp(36px,4.4vw,54px);border-image:url('img/lace-card.png') 140 154 124 154 / clamp(40px,5vw,62px) clamp(44px,5.4vw,68px) clamp(36px,4.4vw,54px) round;background:#F1E4CC;background-clip:padding-box;filter:drop-shadow(0 18px 28px rgba(20,0,4,.35))}
+.choice{font-family:'Jost',system-ui,sans-serif;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;min-height:48px;padding:0 20px;border:1px solid #4E0B17;background:transparent;color:#4E0B17;cursor:pointer}
+.choice.on{background:#4E0B17;color:#FFF8EE}
+.field{font-family:'Jost',system-ui,sans-serif;font-size:16px;min-height:48px;padding:10px 0;border:0;border-bottom:1px solid #4E0B17;background:transparent;color:#2A060D;width:100%;border-radius:0}
+.field:focus{outline:none;border-bottom-color:#D7262B;box-shadow:0 1px 0 #D7262B}
+.enter{transition:background .3s ease,color .3s ease}
+.enter:hover{background:#FFF1EC;color:#2A060D}
+.cur{position:fixed;inset:0;z-index:1000;overflow:hidden;background:#111;color:#FFF1EC;font-family:'Jost',system-ui,sans-serif;display:flex;align-items:center;justify-content:center;transition:opacity 1.3s ease;cursor:url('img/cursor99.png') 1 1,default}
+.cur .enter{cursor:inherit}
+.cur.opening{opacity:0;pointer-events:none}
+.spark{position:absolute;z-index:3;pointer-events:none;opacity:0;margin:-6px 0 0 -6px;filter:drop-shadow(0 0 4px currentColor)}
+.spark.a{animation:sparkA .9s ease-out forwards}
+.spark.b{animation:sparkB .9s ease-out forwards}
+@keyframes sparkA{0%{opacity:1;transform:translate(0,0) scale(1) rotate(0)}100%{opacity:0;transform:translate(6px,34px) scale(.2) rotate(90deg)}}
+@keyframes sparkB{0%{opacity:1;transform:translate(0,0) scale(1) rotate(0)}100%{opacity:0;transform:translate(-6px,34px) scale(.2) rotate(-90deg)}}
+@media(prefers-reduced-motion:reduce){.spark{display:none}.cur{transition:opacity .4s ease}}
+.tex{position:absolute;inset:0;pointer-events:none;object-fit:cover;width:100%;height:100%}
+.modal{position:fixed;inset:0;z-index:900;display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;padding:clamp(16px,4vw,56px)}
+.sheet{position:relative;width:min(100%,760px);background:#FFF8EE;color:#4E0B17;padding:clamp(28px,5vw,64px);box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.close-btn{position:absolute;right:12px;top:12px;width:48px;height:48px;border:0;background:none;cursor:pointer;color:inherit;display:flex;align-items:center;justify-content:center}
+.tl{display:flex;flex-direction:column;align-items:center;text-align:center}
+.ev{display:flex;flex-direction:column;align-items:center;gap:6px;max-width:30ch}
+.ev b{font-family:'WCRC',Georgia,serif;font-weight:400;font-size:clamp(26px,3vw,36px);line-height:1}
+.ev span{font-size:16px;line-height:1.5}
+.seg{width:2px;height:34px;margin:10px 0;background:currentColor}
+.merge{height:34px;margin:0 25%;border:2px solid #4E0B17;border-top:0;border-radius:0 0 28px 28px}
+.photo-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.photo-strip img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+@media(max-width:640px){.photo-strip{grid-template-columns:repeat(2,1fr)}}
+.montage-bg{position:fixed;inset:0;z-index:950;background:#000;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.montage-img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;animation:fadeSnap .6s ease}
+@keyframes fadeSnap{0%{opacity:0;transform:scale(1.04)}100%{opacity:1;transform:scale(1)}}
+.gift-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px;width:100%;max-width:640px}
+.gift-card{display:flex;flex-direction:column;align-items:center;gap:14px;padding:28px 20px;background:rgba(78,11,23,.06);text-align:center}
+.graph-placeholder{display:flex;flex-direction:column;align-items:center;gap:24px;padding:clamp(40px,6vw,80px) 24px;text-align:center;min-height:400px;justify-content:center}
+.quiz-opt{display:block;width:100%;text-align:left;padding:16px 20px;border:1px solid #4E0B17;background:transparent;font-family:inherit;font-size:16px;line-height:1.4;color:#4E0B17;cursor:pointer;transition:background .15s,color .15s}
+.quiz-opt:hover{background:#4E0B17;color:#FFF8EE}
+.chip{height:44px;flex:1}
+.tex-tile{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.sticker{filter:drop-shadow(2px 4px 8px rgba(20,0,4,.3))}
+.grain{position:fixed;inset:0;z-index:2000;pointer-events:none;opacity:.08;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)'/%3E%3C/svg%3E")}
+.node{width:64px;height:64px;border-radius:50%;border:2px solid currentColor;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+</style>
 
-  <p class="intro">
-    Delaney Heileman and Tessa Allison are getting married!
-  </p>
 
-  <p class="date">
-    February 27, 2027 &nbsp;·&nbsp; Tucson, Arizona
-  </p>
+<div style="position:relative;background:#F3D5D6;color:#4E0B17;font-family:'Jost',system-ui,sans-serif;--rule:rgba(78,11,23,.28);overflow-x:hidden">
+<div class="grain" aria-hidden="true"></div>
+
+<!-- CURTAIN -->
+<div class="cur" id="curtain" role="dialog" aria-label="Welcome">
+  <img class="photo" src="img/finally-sign.jpg" alt="Love's sign showing 02 27 2027 with Tessa and Delaney below" style="position:absolute;inset:0;object-position:center 55%">
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 35%,rgba(0,0,0,0) 65%,rgba(0,0,0,.45) 100%)"></div>
+  <div style="position:relative;z-index:1;width:100%;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(24px,4vw,48px) clamp(24px,5vw,72px)">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+      <span style="font-size:13px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#F3D5D6">Tessa</span>
+      <button type="button" class="enter" id="enterBtn" style="display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 clamp(20px,3.5vw,44px);border:1px solid #FFF1EC;color:#FFF1EC;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;background:transparent;font-family:inherit;text-shadow:none">Start the Road Trip</button>
+      <span style="font-size:13px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#F3D5D6">Delaney</span>
+    </div>
+  </div>
 </div>
 
-</header> <main>
-<section>
-  <div class="container">
-    <h2 class="section-title">Wedding Weekend</h2>
+<!-- HERO -->
+<section id="top" class="hero" style="position:relative;overflow:hidden;background:#120406;color:#FFF1EC;display:flex;flex-direction:column">
+  <img class="photo" src="img/rocks-holding-hands.jpg" alt="Tessa and Delaney holding hands on the boulders at Joshua Tree" style="position:absolute;inset:0;object-position:center 55%">
+  <div style="position:absolute;left:0;right:0;top:0;height:120px;background:linear-gradient(180deg,rgba(18,4,6,.55) 0%,rgba(18,4,6,0) 100%)"></div>
+  <nav class="nav" aria-label="Sections" style="position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:0 clamp(18px,3.4vw,56px);padding-top:clamp(8px,1.4vw,20px)">
+    <a href="#weekend">The weekend</a>
+    <a href="#rsvp">RSVP</a>
+    <a href="#attire">Attire</a>
+    <a href="#story">Our story</a>
+    <a href="#stay">Stay</a>
+    <a href="#registry">Registry</a>
+  </nav>
+  <div style="flex:1"></div>
+  <div style="position:relative;background:#D7262B;padding:clamp(34px,4.6vw,70px) 0 clamp(6px,0.9vw,14px)">
+    <h1 class="wcrc" style="margin:0;font-size:clamp(56px,15vw,210px);line-height:.88;white-space:nowrap;text-align:center;color:#FFF1EC">02.27<span style="margin-left:-.085em">.27</span></h1>
+  </div>
+</section>
 
-    <div class="event">
-      <div class="event-date">Friday, February 26, 2027</div>
-      <h3>Welcome Party</h3>
-      <div class="location">Greg &amp; Jeri's</div>
-      <p>
-        Join us as we kick off the wedding weekend together.
-      </p>
+<!-- TICKER -->
+<div aria-hidden="true" style="background:#4E0B17;color:#F3D5D6;overflow:hidden;padding:18px 0">
+  <div class="ticker wcrc" style="font-size:clamp(20px,2vw,28px)">
+    <span>TESSA &amp; DELANEY<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>WELCOME PARTY 02.26.2027<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>WEDDING 02.27.2027<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>TUCSON<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg></span><span>TESSA &amp; DELANEY<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>WELCOME PARTY 02.26.2027<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>WEDDING 02.27.2027<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>TUCSON<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg></span><span>TESSA &amp; DELANEY<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>WELCOME PARTY 02.26.2027<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>WEDDING 02.27.2027<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>TUCSON<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg></span><span>TESSA &amp; DELANEY<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>WELCOME PARTY 02.26.2027<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>WEDDING 02.27.2027<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>TUCSON<svg viewBox="0 0 24 24" style="height:.62em;width:.62em;margin:0 .5em;vertical-align:.06em" fill="currentColor"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg></span>
+  </div>
+</div>
+
+<!-- WEEKEND -->
+<section id="weekend" class="wrap sec" style="display:flex;flex-direction:column;gap:clamp(48px,6vw,80px)">
+  <p style="margin:0;max-width:22ch;font-size:clamp(34px,4.4vw,64px);line-height:1.08;letter-spacing:-.035em;font-weight:500">One wedding. Three parties. Clear your weekend.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px">
+    <a href="#welcome" class="card" style="background:#4A1028;color:#F1E6FF;position:relative;overflow:hidden;transform:rotate(-.6deg)">
+      <img class="tex" src="img/tex-velvet-plum.jpg" alt="" aria-hidden="true" style="opacity:.3;mix-blend-mode:screen">
+      <span style="display:flex;justify-content:space-between;position:relative" class="meta"><span>Friday · 02.26.27</span><span class="num">01</span></span>
+      <span style="display:flex;flex-direction:column;gap:10px;position:relative">
+        <span class="wcrc" style="font-size:clamp(40px,4vw,60px);line-height:.92">WELCOME PARTY</span>
+        <span class="body">5 – 9 pm · Greg &amp; Jeri's house</span>
+      </span>
+    </a>
+    <a href="#wedding" class="card" style="background:#D7262B;color:#FFF1EC;position:relative;overflow:hidden;transform:rotate(.5deg)">
+      <img class="tex" src="img/tex-crimson-velvet.jpg" alt="" aria-hidden="true" style="opacity:.2;mix-blend-mode:multiply">
+      <span style="display:flex;justify-content:space-between;position:relative" class="meta"><span>Saturday · 02.27.27</span><span class="num">02</span></span>
+      <span style="display:flex;flex-direction:column;gap:10px;position:relative">
+        <span class="wcrc" style="font-size:clamp(40px,4vw,60px);line-height:.92">THE WEDDING</span>
+        <span class="body">5 – 11 pm · Stillwell House</span>
+      </span>
+    </a>
+    <a href="#brunch" class="card" style="background:#A9B41F;color:#1F2E16;position:relative;overflow:hidden;transform:rotate(-.4deg)">
+      <img class="tex" src="img/tex-gold-quatrefoil.jpg" alt="" aria-hidden="true" style="opacity:.14;mix-blend-mode:multiply">
+      <span style="display:flex;justify-content:space-between;position:relative" class="meta"><span>Sunday · 02.28.27</span><span class="num">03</span></span>
+      <span style="display:flex;flex-direction:column;gap:10px;position:relative">
+        <span class="wcrc" style="font-size:clamp(40px,4vw,60px);line-height:.92">SUNDAY BRUNCH</span>
+        <span class="body">11:30 am · Tessa &amp; Delaney's</span>
+      </span>
+    </a>
+  </div>
+</section>
+
+<!-- Interlude: store aisle, before welcome party -->
+<figure style="margin:0;background:#FFF8EE;padding:0 clamp(20px,4vw,56px) clamp(56px,7vw,104px)">
+  <img class="photo" src="img/store-aisle.jpg" alt="Tessa and Delaney in the convenience store aisle under the Water and Soda signs" style="aspect-ratio:2/1;object-position:center 42%;max-width:1320px;margin:0 auto">
+</figure>
+<!-- 01 WELCOME PARTY -->
+<section id="welcome" style="background:#4A1028;color:#F1E6FF;--rule:rgba(241,230,255,.28);position:relative;overflow:hidden">
+  <img class="tex" src="img/tex-velvet-plum.jpg" alt="" aria-hidden="true" style="opacity:.32;mix-blend-mode:screen">
+  <div class="wrap sec" style="position:relative;display:flex;flex-direction:column;gap:clamp(40px,5vw,72px)">
+    <div class="head">
+      <h2 class="h2">WELCOME<br>PARTY</h2>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px">
+        <span class="num">01</span>
+        <span class="meta" style="color:#E8B4D0">Friday, February 26</span>
+      </div>
     </div>
-
-    <div class="event">
-      <div class="event-date">Saturday, February 27, 2027</div>
-      <h3>Ceremony &amp; Reception</h3>
-      <div class="location">Stillwell House</div>
-      <p>
-        The big day. We can't wait to celebrate with everyone we love.
-      </p>
+    <div class="two">
+      <div style="position:relative;width:100%;padding-right:clamp(12px,1.6vw,22px);padding-bottom:clamp(12px,1.6vw,22px);transform:rotate(-1.2deg)">
+        <div style="position:absolute;right:0;bottom:0;width:calc(100% - clamp(12px,1.6vw,22px));height:calc(100% - clamp(12px,1.6vw,22px));background:url('img/tex-harlequin.jpg') center/cover"></div>
+        <img class="photo" src="img/facing-love.jpg" alt="Tessa and Delaney facing each other under the Love's canopy at night" style="aspect-ratio:3/4;position:relative;height:auto">
+      </div>
+      <div style="display:flex;flex-direction:column;gap:36px">
+        <p class="lead">Stargazing, horoscopes and dreamy 1920s occult glamour.</p>
+        <dl class="facts">
+          <dt class="meta" style="color:#E8B4D0">When</dt><dd>5 – 9 pm</dd>
+          <dt class="meta" style="color:#E8B4D0">Where</dt><dd>Greg &amp; Jeri's house<br>4331 E La Paloma</dd>
+          <dt class="meta" style="color:#E8B4D0">Wear</dt><dd>Dress sharp, in pastels, sunset sherbet shades, and every blue and purple. Dress like the sky, or like your horoscope sign.</dd>
+        </dl>
+        <div style="display:grid;grid-template-columns:repeat(8,minmax(0,1fr))" aria-label="Palette: pastel yellow, creamsicle, blush, dusty lavender, sky, cornflower, violet, midnight">
+          <span style="height:48px;background:#F7E8A4"></span>
+          <span style="height:48px;background:#FFB677"></span>
+          <span style="height:48px;background:#F2C6D6"></span>
+          <span style="height:48px;background:#B6A8D4"></span>
+          <span style="height:48px;background:#A9CDEB"></span>
+          <span style="height:48px;background:#6F8FD8"></span>
+          <span style="height:48px;background:#6B4BB0"></span>
+          <span style="height:48px;background:#2A3270;box-shadow:inset 0 0 0 1px rgba(236,232,255,.25)"></span>
+        </div>
+        <a class="ul" href="https://www.google.com/maps/search/?api=1&amp;query=4331+E+La+Paloma+Tucson+AZ" target="_blank" rel="noopener" style="align-self:flex-start">Directions ↗</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="container">
-    <h2 class="section-title">Where to Stay</h2>
-
-    <div class="info">
-      <p>
-        We are working on reserving a room block and will have
-        more information soon.
-      </p>
-
-      <p>
-        In the meantime, we recommend staying
-        <span class="highlight">downtown Tucson</span>
-        so you can walk to the venue and enjoy everything
-        the area has to offer.
-      </p>
-
-      <p>
-        More details coming soon.
-      </p>
+<!-- 02 WEDDING -->
+<section id="wedding" style="background:#EBA9B2;color:#4E0B17;position:relative;overflow:hidden">
+  <div class="lace-band" aria-hidden="true" style="position:absolute;left:0;right:0;top:calc(clamp(56px,6vw,84px)*-0.45);z-index:2"></div>
+  <img class="tex" src="img/tex-ivory-moire.jpg" alt="" aria-hidden="true" style="opacity:.12;mix-blend-mode:multiply">
+  <div class="wrap sec" style="position:relative;display:flex;flex-direction:column;gap:clamp(40px,5vw,72px)">
+    <div class="head">
+      <h2 class="h2">THE<br>WEDDING</h2>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px">
+        <span class="num">02</span>
+        <span class="meta">Saturday, February 27</span>
+      </div>
+    </div>
+    <div class="two">
+      <div style="display:flex;flex-direction:column;gap:36px">
+        <p class="lead">Vows at five, then dinner, dancing and flowers everywhere.</p>
+        <dl class="facts">
+          <dt class="meta">Ceremony</dt><dd>5 pm</dd>
+          <dt class="meta">Reception</dt><dd>Right after, until 11 pm</dd>
+          <dt class="meta">Where</dt><dd>Stillwell House<br>134 S 5th Ave, Tucson</dd>
+        </dl>
+        <a class="ul" href="https://www.google.com/maps/search/?api=1&amp;query=Stillwell+House+134+S+5th+Ave+Tucson+AZ" target="_blank" rel="noopener" style="align-self:flex-start">Directions ↗</a>
+      </div>
+      <div style="position:relative;width:100%;padding-right:clamp(12px,1.6vw,22px);padding-bottom:clamp(12px,1.6vw,22px);transform:rotate(1deg)">
+        <div style="position:absolute;right:0;bottom:0;width:calc(100% - clamp(12px,1.6vw,22px));height:calc(100% - clamp(12px,1.6vw,22px));background:url('img/tex-crimson-velvet.jpg') center/cover"></div>
+        <img class="photo" src="img/veil-kiss.jpg" alt="Wrapped together in a veil, laughing, under a big red heart sign" style="aspect-ratio:4/5;position:relative;object-position:center 40%">
+      </div>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="container">
-    <h2 class="section-title">Getting to Tucson</h2>
-
-    <div class="info">
-      <p>
-        Flying directly into
-        <span class="highlight">Tucson International Airport (TUS)</span>
-        is the easiest option.
-      </p>
-
-      <p>
-        However, sometimes flying into
-        <span class="highlight">Phoenix Sky Harbor (PHX)</span>
-        can be cheaper.
-      </p>
-
-      <p>
-        If you fly into Phoenix, we recommend taking a shuttle
-        with <span class="highlight">Groome Transportation</span>
-        to get to Tucson.
-      </p>
+<!-- 03 SUNDAY BRUNCH -->
+<section id="brunch" style="background:#FFF8EE;color:#4E0B17;--rule:rgba(78,11,23,.28);position:relative;overflow:hidden">
+  <div class="wrap sec" style="position:relative;display:flex;flex-direction:column;gap:clamp(40px,5vw,72px)">
+    <div class="head">
+      <h2 class="h2">SUNDAY<br>BRUNCH</h2>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px">
+        <span class="num">03</span>
+        <span class="meta">Sunday, February 28</span>
+      </div>
+    </div>
+    <div class="two">
+      <div style="display:flex;flex-direction:column;gap:36px">
+        <p class="lead">One more morning together before everyone scatters.</p>
+        <dl class="facts">
+          <dt class="meta">When</dt><dd>11:30 am</dd>
+          <dt class="meta">Where</dt><dd>Tessa &amp; Delaney's<br>2902 E Calle Glorietta</dd>
+          <dt class="meta">Mood</dt><dd>Extremely casual. Hosted by the brides themselves, at the house, with coffee going until it runs out.</dd>
+        </dl>
+        <a class="ul" href="https://www.google.com/maps/search/?api=1&amp;query=2902+E+Calle+Glorietta+Tucson+AZ" target="_blank" rel="noopener" style="align-self:flex-start">Directions ↗</a>
+      </div>
+      <div style="position:relative;width:100%;padding-right:clamp(12px,1.6vw,22px);padding-bottom:clamp(12px,1.6vw,22px);transform:rotate(1.4deg)">
+        <div style="position:absolute;right:0;bottom:0;width:calc(100% - clamp(12px,1.6vw,22px));height:calc(100% - clamp(12px,1.6vw,22px));background:#C5D631"></div>
+        <img class="photo" src="img/snacks-curb.jpg" alt="Gas station snacks, a blue slushie and a scratch ticket between two wedding dresses" style="aspect-ratio:4/3;position:relative;height:auto">
+      </div>
     </div>
   </div>
 </section>
 
-</main> <footer> <h2>We Can't Wait to Celebrate With You</h2> <p>Delaney &amp; Tessa</p> <p>February 27, 2027 · Tucson, Arizona</p> </footer> </body> </html>
+
+<!-- 03 ATTIRE -->
+<section id="attire" style="background:#B01E5E;color:#FFF1EC;--rule:rgba(255,241,236,.3);position:relative;overflow:hidden">
+  <img class="tex" src="img/tex-pink-suede.jpg" alt="" aria-hidden="true" style="opacity:.2;mix-blend-mode:screen">
+  <div class="wrap sec" style="position:relative;display:flex;flex-direction:column;gap:clamp(40px,5vw,72px)">
+    <div class="head">
+      <h2 class="h2">UPSTAGE<br>THE BRIDES</h2>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px">
+        <span class="num">04</span>
+        <span class="meta">Attire</span>
+      </div>
+    </div>
+    <div class="two">
+      <div style="display:flex;flex-direction:column;gap:24px;max-width:520px">
+        <p class="lead">Gay Met Gala Fever Dream.</p>
+        <p class="body">Wear the thing you've always wanted to wear, or take a big risk. This is a celebration, so dress like it. Who knows, you might even win best dressed.</p>
+        <p class="body">Nothing is off limits except boring. Wear your wedding dress, for all we care.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px">
+          <button type="button" id="btnQuiz" class="btn" style="border-color:#FFF1EC">Find your look: style quiz</button>
+          <a href="https://www.pinterest.com/delaney6590/wedding-30/guest-outfit-inspo/" target="_blank" rel="noopener" class="btn" style="border-color:#FFF1EC">Outfit inspiration ↗</a>
+        </div>
+      </div>
+      <div style="position:relative;width:min(100%,460px);justify-self:center;aspect-ratio:772/1286">
+        <div style="position:absolute;left:47.2%;top:4.8%;width:44.7%;height:39.3%;border-radius:50%;overflow:hidden">
+          <img class="photo" src="img/cups-heart.jpg" alt="Tessa and Delaney sipping fountain drinks under a heart sign" style="object-position:45% 72%;transform:scale(1.35)">
+        </div>
+        <img src="img/mirror.png" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Photo strip -->
+<div class="photo-strip" aria-hidden="true">
+  <img src="img/canopy.jpg" alt="" style="object-position:center 22%">
+  <img src="img/heart-hands.jpg" alt="" style="object-position:center 38%">
+  <img src="img/curb.jpg" alt="" style="object-position:center 55%">
+  <img src="img/bw-heart.jpg" alt="" style="object-position:center 30%">
+</div>
+
+<!-- 04 OUR STORY -->
+<section id="story" class="wrap sec" style="display:flex;flex-direction:column;gap:clamp(48px,6vw,88px)">
+  <div class="head">
+    <h2 class="h2">OUR<br>STORY</h2>
+    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px">
+      <span class="num">05</span>
+      <span class="meta">Pick your adventure</span>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px">
+    <button type="button" class="card" id="btnTimeline" style="background:#4A1028;color:#F1E6FF;position:relative;overflow:hidden">
+      <img class="tex" src="img/tex-velvet-plum.jpg" alt="" aria-hidden="true" style="opacity:.28;mix-blend-mode:screen">
+      <span class="num" style="position:relative">I.</span>
+      <span style="display:flex;flex-direction:column;gap:10px;position:relative">
+        <span class="wcrc" style="font-size:clamp(32px,3.2vw,46px);line-height:.92">EXPLORE OUR TIMELINE</span>
+        <span class="body">From different corners of the country to the same corner of the couch.</span>
+      </span>
+    </button>
+    <button type="button" class="card" id="btnMontage" style="background:#D7262B;color:#FFF1EC;position:relative;overflow:hidden">
+      <img class="tex" src="img/tex-crimson-velvet.jpg" alt="" aria-hidden="true" style="opacity:.2;mix-blend-mode:multiply">
+      <span class="num" style="position:relative">II.</span>
+      <span style="display:flex;flex-direction:column;gap:10px;position:relative">
+        <span class="wcrc" style="font-size:clamp(32px,3.2vw,46px);line-height:.92">DON'T BLINK</span>
+        <span class="body">A rapid-fire photo montage. Try to keep up.</span>
+      </span>
+    </button>
+    <button type="button" class="card" id="btnGraph" style="background:#B01E5E;color:#FFF1EC;position:relative;overflow:hidden">
+      <img class="tex" src="img/tex-pink-suede.jpg" alt="" aria-hidden="true" style="opacity:.2;mix-blend-mode:screen">
+      <span class="num" style="position:relative">III.</span>
+      <span style="display:flex;flex-direction:column;gap:10px;position:relative">
+        <span class="wcrc" style="font-size:clamp(32px,3.2vw,46px);line-height:.92">6 DEGREES OF SEPARATION</span>
+        <span class="body">Click on guests and discover how everyone is connected.</span>
+      </span>
+    </button>
+  </div>
+</section>
+
+<!-- TIMELINE MODAL -->
+<div id="m-timeline" style="display:none"><div class="modal" role="dialog" aria-modal="true" aria-label="Timeline" style="background:rgba(42,6,13,.72)">
+  <div class="sheet">
+    <button type="button" data-close="1" class="close-btn" aria-label="Close"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <div class="tl">
+      <span class="meta">A timeline</span>
+      <h3 class="wcrc" style="margin:10px 0 clamp(28px,4vw,48px);font-size:clamp(44px,7vw,84px);line-height:.9">TESSA &amp; DELANEY</h3>
+    </div>
+    <div style="display:flex;justify-content:center;gap:clamp(16px,4vw,48px)">
+      <div class="tl" style="flex:1 1 0;min-width:0;color:#B01E5E">
+        <span class="meta" style="margin-bottom:18px">Tessa</span>
+        <div class="ev"><b>Arkansas</b><span>Born and raised.</span></div>
+        <div class="seg"></div>
+        <div class="ev"><b>New Mexico</b><span>Her mom moves to NM. A year later, Tessa follows.</span></div>
+        <div class="seg"></div>
+        <div class="ev"><b>Art School</b><span>Then trades the studio for the soil and becomes a farmer.</span></div>
+        <div class="seg" style="margin-bottom:0"></div>
+      </div>
+      <div class="tl" style="flex:1 1 0;min-width:0;color:#D7262B">
+        <span class="meta" style="margin-bottom:18px">Delaney</span>
+        <div class="ev"><b>ABQ</b><span>Born and raised in Albuquerque.</span></div>
+        <div class="seg"></div>
+        <div class="ev"><b>Senior Year</b><span>Starts her Girl Scout Gold Award project at an elementary school. The principal invites someone who just moved from the east coast for FoodCorps: Fallon.</span></div>
+        <div class="seg"></div>
+        <div class="ev"><b>The Match</b><span>Months later, Fallon matches with Delaney's brother Grant on Tinder. Delaney's verdict: they HAVE to go out.</span></div>
+        <div class="seg" style="margin-bottom:0"></div>
+      </div>
+    </div>
+    <div class="merge" aria-hidden="true"></div>
+    <div class="tl">
+      <div class="seg" style="margin-top:0"></div>
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="#D7262B"><path d="M12 0c1 7 4 10 12 12-8 2-11 5-12 12-1-7-4-10-12-12 8-2 11-5 12-12z"/></svg>
+      <span class="meta" style="margin:14px 0 4px">The fate chain</span>
+      <div class="seg"></div>
+      <div class="ev"><b>Hawaii &amp; Back</b><span>Fallon and Grant start dating. Then Fallon moves to Hawaii — will they make it? She comes back, and starts teaching cooking classes on local farms.</span></div>
+      <div class="seg"></div>
+      <div class="ev"><b>The Farm</b><span>On one of those farms, Fallon and Grant get to know the farmer: Tessa.</span></div>
+      <div class="seg"></div>
+      <div class="ev"><b>3 Years</b><span>Solstice parties, hangouts — Fallon and Grant invite Delaney every single time. For three years, she always has a conflict.</span></div>
+      <div class="seg"></div>
+      <div class="ev"><b>Farmers Market</b><span>Then Delaney spots Tessa at the farmers market, and develops a long crush.</span></div>
+      <div class="seg"></div>
+      <div style="width:min(200px,60%);aspect-ratio:3/4;overflow:hidden;margin:8px 0">
+        <img src="img/pride.jpg" alt="Tessa and Delaney at Pride with matching tattoos" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;filter:sepia(.15) contrast(.95)">
+      </div>
+      <div class="seg"></div>
+      <div class="ev"><b>[YEAR]</b><span>[More to fill in — the first date, the proposal]</span></div>
+      <div class="seg"></div>
+      <div class="ev"><b>12.2025</b><span>Engagement photos in Joshua Tree, then a midnight stop at Love's.</span></div>
+      <div class="seg"></div>
+      <div class="ev"><b>02.27.27</b><span>We get married. Thanks, Fallon.</span></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- MONTAGE MODAL -->
+<div id="m-montage" style="display:none"><div class="montage-bg" role="dialog" aria-modal="true" aria-label="Photo montage">
+  <img class="montage-img" id="mgImg" alt="">
+  <div style="position:absolute;bottom:clamp(20px,4vw,40px);left:0;right:0;display:flex;justify-content:center;z-index:2">
+    <span class="meta" style="color:rgba(255,255,255,.7)" id="mgCount"></span>
+  </div>
+  <button type="button" data-close="1" class="close-btn" aria-label="Close" style="position:absolute;right:16px;top:16px;color:#fff;z-index:2"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div></div>
+
+<!-- 6 DEGREES MODAL -->
+<div id="m-graph" style="display:none"><div class="modal" role="dialog" aria-modal="true" aria-label="6 Degrees of Separation" style="background:rgba(42,6,13,.72)">
+  <div class="sheet" style="max-width:900px">
+    <button type="button" data-close="1" class="close-btn" aria-label="Close"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <div class="graph-placeholder">
+      <span class="meta">Coming soon</span>
+      <h3 class="wcrc" style="margin:0;font-size:clamp(36px,5vw,64px);line-height:.9">6 DEGREES OF<br>SEPARATION</h3>
+      <p class="body" style="max-width:36ch">Click on any guest to discover the web of connections — friends, family, and the unexpected links that bring this whole crew together.</p>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;align-items:center;opacity:.45;margin-top:16px">
+        <div class="node" style="color:#B01E5E">Tessa</div>
+        <svg viewBox="0 0 60 2" width="60" height="2"><line x1="0" y1="1" x2="60" y2="1" stroke="#4E0B17" stroke-width="1" stroke-dasharray="4 4"/></svg>
+        <div class="node" style="color:#D7262B">Delaney</div>
+        <svg viewBox="0 0 60 2" width="60" height="2"><line x1="0" y1="1" x2="60" y2="1" stroke="#4E0B17" stroke-width="1" stroke-dasharray="4 4"/></svg>
+        <div class="node" style="color:#4A1028">You?</div>
+      </div>
+      <p class="meta" style="margin-top:24px;opacity:.6">We're mapping the guest connections now.<br>Check back closer to the wedding!</p>
+    </div>
+  </div>
+</div></div>
+
+<!-- STYLE QUIZ MODAL -->
+<div id="m-quiz" style="display:none"><div class="modal" role="dialog" aria-modal="true" aria-label="Style quiz" style="background:rgba(42,6,13,.72)">
+  <div class="sheet" style="max-width:640px">
+    <button type="button" data-close="1" class="close-btn" aria-label="Close"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <div id="qAsk" style="display:flex;flex-direction:column;gap:24px">
+        <span class="meta">Style quiz · <span id="qProg"></span></span>
+        <h3 class="wcrc" style="margin:0;font-size:clamp(28px,4vw,44px);line-height:1" id="qText"></h3>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <button type="button" class="quiz-opt" data-qi="0" id="qo1"></button>
+          <button type="button" class="quiz-opt" data-qi="1" id="qo2"></button>
+          <button type="button" class="quiz-opt" data-qi="2" id="qo3"></button>
+          <button type="button" class="quiz-opt" data-qi="3" id="qo4"></button>
+        </div>
+      </div>
+    <div id="qRes" style="display:none;flex-direction:column;gap:24px">
+        <span class="meta">Your look</span>
+        <h3 class="wcrc" style="margin:0;font-size:clamp(36px,5.5vw,64px);line-height:.9" id="rTitle"></h3>
+        <p class="body" style="font-size:18px" id="rTag"></p>
+        <div style="display:flex;gap:0" aria-label="Your palette">
+          <span class="chip" id="rC1"></span>
+          <span class="chip" id="rC2"></span>
+          <span class="chip" id="rC3"></span>
+          <span class="chip" id="rC4"></span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+          <img class="tex-tile" id="rT1" alt="">
+          <img class="tex-tile" id="rT2" alt="">
+          <img class="tex-tile" id="rT3" alt="">
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <span class="meta">The pieces</span>
+          <p class="body" style="border-top:1px solid rgba(78,11,23,.25);padding-top:10px" id="rP1"></p>
+          <p class="body" style="border-top:1px solid rgba(78,11,23,.25);padding-top:10px" id="rP2"></p>
+          <p class="body" style="border-top:1px solid rgba(78,11,23,.25);padding-top:10px" id="rP3"></p>
+          <p class="body" style="border-top:1px solid rgba(78,11,23,.25);padding-top:10px" id="rP4"></p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <span class="meta">Shop it secondhand</span>
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <a id="rThred" target="_blank" rel="noopener" class="btn" style="border-color:#4E0B17">ThredUp ↗</a>
+            <a id="rTrr" target="_blank" rel="noopener" class="btn" style="border-color:#4E0B17">The RealReal ↗</a>
+            <a id="rEbay" target="_blank" rel="noopener" class="btn" style="border-color:#4E0B17">eBay ↗</a>
+          </div>
+        </div>
+        <button type="button" id="btnRetake" class="ul" style="align-self:flex-start;background:none;border-top:0;border-left:0;border-right:0;cursor:pointer;font-family:inherit;color:inherit;padding-left:0;padding-right:0">Retake the quiz</button>
+      </div>
+    </sc-if>
+  </div>
+</div></div>
+
+<!-- 05 STAY -->
+<section id="stay" style="background:#C5D631;color:#1F2E16;--rule:rgba(31,46,22,.3);position:relative;overflow:hidden">
+  <img src="img/lizard.png" alt="" aria-hidden="true" class="sticker" style="position:absolute;right:clamp(20px,4vw,80px);top:clamp(20px,3vw,48px);width:clamp(90px,11vw,150px);opacity:.85;transform:scaleX(-1) rotate(6deg);pointer-events:none;z-index:2">
+  <div class="wrap sec" style="position:relative;display:flex;flex-direction:column;gap:clamp(40px,5vw,72px)">
+    <div class="head">
+      <span class="meta">Where to stay</span>
+      <span class="num">06</span>
+    </div>
+    <!-- Billboard with oversized overflow text -->
+    <div style="position:relative;width:min(100%,780px);align-self:center;margin-bottom:clamp(40px,10vw,120px)">
+      <div style="position:relative;width:100%;aspect-ratio:900/790">
+        <img src="img/billboard.png" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%">
+        <img src="img/fringe-beads.jpg" alt="" aria-hidden="true" style="position:absolute;left:6.4%;top:49.5%;width:83.4%;height:auto;mix-blend-mode:multiply;pointer-events:none">
+      </div>
+      <div style="position:absolute;left:-14%;right:-14%;top:3%;height:56%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3%;color:#4E0B17;text-align:center;pointer-events:none">
+        <h2 class="wcrc" style="margin:0;font-size:clamp(52px,13vw,164px);line-height:.85;white-space:nowrap">STAY<br>DOWNTOWN</h2>
+        <span class="meta" style="font-size:clamp(9px,1.2vw,13px)">Tucson · walkable to Stillwell House</span>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px">
+      <div class="card" style="min-height:0;background:#FFF1EC;cursor:default">
+        <span style="display:flex;flex-direction:column;gap:12px">
+          <span class="wcrc" style="font-size:clamp(32px,3vw,44px);line-height:.95;color:#4E0B17">HOTEL CONGRESS</span>
+          <span class="body">311 E Congress St, Tucson. A 1919 downtown landmark with a lobby bar and live music.</span>
+        </span>
+        <a class="ul" href="https://hotelcongress.com" target="_blank" rel="noopener" style="align-self:flex-start;color:#4E0B17">Book ↗</a>
+      </div>
+      <div class="card" style="min-height:0;background:#FFF1EC;cursor:default">
+        <span style="display:flex;flex-direction:column;gap:12px">
+          <span class="wcrc" style="font-size:clamp(32px,3vw,44px);line-height:.95;color:#4E0B17">AC HOTEL DOWNTOWN</span>
+          <span class="body">151 E Broadway Blvd, Tucson. Marriott, with a rooftop pool, a block from Hotel Congress.</span>
+        </span>
+        <a class="ul" href="https://www.marriott.com/hotels/travel/tusad-ac-hotel-tucson-downtown/" target="_blank" rel="noopener" style="align-self:flex-start;color:#4E0B17">Book ↗</a>
+      </div>
+    </div>
+    <!-- Getting to Tucson -->
+    <div class="two" style="align-items:start;margin-top:clamp(16px,2vw,32px)">
+      <div style="display:flex;flex-direction:column;gap:28px">
+        <h3 class="wcrc" style="margin:0;font-size:clamp(32px,4vw,52px);line-height:.92;color:#1F2E16">GETTING TO TUCSON</h3>
+        <p class="body">It is easiest to fly into the Tucson International Airport — which is about 30 minutes from the welcome party, and 8 miles from the wedding venue. Frontier does not fly into Tucson and some companies like Delta have limited service, so looking at flying into Phoenix could also make sense.</p>
+        <p class="body">Tucson is about 2 hours from the Phoenix airport. Given its size, there are more flights, often at a cheaper price. You can either rent a car and drive, or take an airport shuttle. We have used Groome Transportation in the past.</p>
+      </div>
+      <img src="img/uhaul.jpg" alt="Tessa and Delaney holding hands in front of a U-Haul at Love's" style="width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 45%">
+    </div>
+    <!-- Weather with inline saguaro -->
+    <div style="display:flex;flex-direction:column;gap:28px">
+      <h3 class="wcrc" style="margin:0;font-size:clamp(32px,4vw,52px);line-height:.92;color:#1F2E16">WEATHER</h3>
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,4vw,56px);align-items:center">
+        <div style="display:flex;flex-direction:column;gap:20px;max-width:64ch">
+          <p class="body">If you are coming from a cold place, we can guarantee the weather in Tucson will be warmer. However, because it's a desert environment it can get colder in the evening. With El Niño there is also a chance of precipitation. We recommend having a light layer.</p>
+          <p class="body">Because rain is intermittent in the southwest, there can be flash flooding. In the event of rain we recommend using a weather radar app to see when rain might pass to prevent driving on flooded roads (it's just poor infrastructure, not crazy rain).</p>
+        </div>
+        <img src="img/saguaro.png" alt="Saguaro cactus in the desert" style="width:clamp(180px,28vw,380px);aspect-ratio:2/3;object-fit:cover;mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(ellipse 68% 68% at center,#000 52%,transparent 98%);mask-image:radial-gradient(ellipse 68% 68% at center,#000 52%,transparent 98%)">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 REGISTRY -->
+<section id="registry" style="background:#FFF8EE;color:#4E0B17;position:relative;overflow:hidden">
+  <img class="tex" src="img/tex-damask.jpg" alt="" aria-hidden="true" style="opacity:.09;mix-blend-mode:multiply">
+  <div class="wrap sec" style="position:relative;display:flex;flex-direction:column;align-items:center;gap:clamp(28px,4vw,48px);text-align:center">
+    <span class="num">07</span>
+    <h2 class="h2">REGISTRY</h2>
+    <p class="lead" style="max-width:36ch">Your presence is the greatest gift. But if you'd like to celebrate us with something more, here's a peek at our wish list.</p>
+    <div class="gift-grid">
+      <div class="gift-card">
+        <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#4E0B17" stroke-width="1.5"><path d="M8 22L24 8l16 14M12 20v20h24V20"/><rect x="20" y="28" width="8" height="12"/></svg>
+        <span class="meta">For the Home</span>
+      </div>
+      <div class="gift-card">
+        <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#4E0B17" stroke-width="1.5"><path d="M14 6v14a4 4 0 004 4v18M18 6v10M10 6v10M34 6c-4 0-6 6-6 12s2 6 2 10v14"/></svg>
+        <span class="meta">Kitchen &amp; Dining</span>
+      </div>
+      <div class="gift-card">
+        <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#4E0B17" stroke-width="1.5"><circle cx="24" cy="24" r="16"/><path d="M8 24h32M24 8c-5 5-7 10-7 16s2 11 7 16c5-5 7-10 7-16s-2-11-7-16z"/></svg>
+        <span class="meta">Adventures Together</span>
+      </div>
+    </div>
+    <a href="https://www.myregistry.com/wedding-registry/tessa-allison-and-delaney-heileman-tucson-az/5511708" target="_blank" rel="noopener" class="btn" style="border-color:#4E0B17;margin-top:8px">View full registry ↗</a>
+    <p class="meta" style="margin-top:4px">Passcode: <strong style="font-weight:600;letter-spacing:.2em">0227</strong></p>
+  </div>
+</section>
+
+<!-- 07 RSVP -->
+<section id="rsvp" style="background:#4E0B17;color:#F3D5D6;--rule:rgba(243,213,214,.25);position:relative;overflow:hidden">
+  <img class="tex" src="img/tex-crimson-velvet.jpg" alt="" aria-hidden="true" style="opacity:.14;mix-blend-mode:screen">
+  <div class="wrap sec" style="position:relative;display:flex;flex-direction:column;gap:clamp(40px,5vw,72px)">
+    <div class="head">
+      <h2 class="h2">RSVP</h2>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px">
+        <span class="num">08</span>
+        <span class="meta">One reply for the whole weekend</span>
+      </div>
+    </div>
+    <div class="two" style="align-items:start">
+      <div style="display:flex;flex-direction:column;gap:32px">
+        <p class="lead" style="max-width:18ch">Tell us who's coming to what. We can't wait to see what you wear.</p>
+        <img class="photo" src="img/sunset-hug.jpg" alt="Hugging at sunset in the desert" style="aspect-ratio:3/2;max-width:520px">
+      </div>
+      <div class="lace-card" style="color:#4E0B17">
+        <div style="padding:clamp(8px,1.6vw,20px)" id="rsBox"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Photo strip before footer -->
+<div class="photo-strip" aria-hidden="true">
+  <img src="img/agave-sit.jpg" alt="" style="object-position:center 45%">
+  <img src="img/carry.jpg" alt="" style="object-position:center 28%">
+  <img src="img/bw-laugh.jpg" alt="" style="object-position:center 32%">
+  <img src="img/desert-hug.jpg" alt="" style="object-position:center 38%">
+</div>
+
+<!-- FOOTER -->
+<footer style="background:#D7262B;color:#FFF1EC;position:relative;overflow:hidden">
+  <img class="tex" src="img/tex-red-linen.jpg" alt="" aria-hidden="true" style="opacity:.18;mix-blend-mode:multiply">
+  <div class="wrap" style="position:relative;padding-top:clamp(56px,7vw,96px);padding-bottom:28px;display:flex;flex-direction:column;gap:clamp(40px,5vw,64px)">
+    <p class="wcrc" style="margin:0;font-size:clamp(64px,21.4vw,300px);line-height:.82;white-space:nowrap;text-align:center">02.27<span style="margin-left:-.085em">.27</span></p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;border-top:1px solid rgba(255,241,236,.4);padding-top:20px">
+      <span class="meta">Tessa &amp; Delaney · Tucson, Arizona</span>
+      <span class="meta">See you there</span>
+    </div>
+  </div>
+</footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
